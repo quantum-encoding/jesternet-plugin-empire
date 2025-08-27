@@ -1,0 +1,13 @@
+{
+    "manifest_version": 1,
+    "id": "com.quantumencoding.memory-palace",
+    "app_min_version": "2.8",
+    "version": "1.0.0",
+    "name": "JesterNet Memory Palace",
+    "description": "Transform your notes into a living, breathing 3D knowledge organism. Navigate semantic clusters, travel through time, witness the birth of connections.",
+    "author": "QUANTUM ENCODING LTD",
+    "homepage_url": "https://quantumencoding.io",
+    "repository_url": "https://github.com/quantum-encoding/memory-palace",
+    "keywords": ["memory", "palace", "3d", "visualization", "knowledge", "graph", "ai", "rag"],
+    "categories": ["productivity", "visualization", "ai"]
+}

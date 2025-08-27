@@ -1,0 +1,27 @@
+{
+  "name": "jesternet-memory-palace",
+  "version": "1.0.0",
+  "description": "The Great Incarnation - Giving the RAG a Body",
+  "author": "QUANTUM ENCODING LTD",
+  "license": "MIT",
+  "keywords": ["joplin", "plugin", "memory", "palace", "rag", "knowledge", "3d"],
+  "scripts": {
+    "dist": "webpack --mode production",
+    "dev": "webpack --mode development --watch",
+    "prepare": "npm run dist"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/three": "^0.160.0",
+    "copy-webpack-plugin": "^11.0.0",
+    "three": "^0.160.0",
+    "d3": "^7.8.5",
+    "typescript": "^5.1.6",
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4",
+    "ts-loader": "^9.5.0"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.7.2"
+  }
+}

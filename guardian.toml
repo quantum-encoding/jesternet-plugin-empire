@@ -1,0 +1,112 @@
+# JesterNet Chronicler Configuration (Guardian-compatible)
+# Copyright (c) 2024 QUANTUM ENCODING LTD
+
+[patterns]
+# Critical documentation patterns
+critical = [
+    "CRITICAL",
+    "SECURITY",
+    "VULNERABILITY",
+    "BREACH",
+]
+
+# High priority patterns  
+high = [
+    "TODO",
+    "FIXME",
+    "BUG",
+    "ERROR",
+]
+
+# Medium priority patterns
+medium = [
+    "HACK",
+    "OPTIMIZE",
+    "REFACTOR",
+    "REVIEW",
+]
+
+# Low priority patterns
+low = [
+    "NOTE",
+    "INFO",
+    "CONSIDER",
+    "MAYBE",
+]
+
+[watch]
+# Watch current directory and all subdirectories
+paths = [
+    "./**/*.py",     # All Python files
+    "./**/*.rs",     # All Rust files
+    "./**/*.js",     # All JavaScript files
+    "./**/*.ts",     # All TypeScript files
+    "./**/*.go",     # All Go files
+    "./**/*.md",     # All Markdown files
+]
+
+# Patterns to ignore
+ignore = [
+    "**/target/**",
+    "**/node_modules/**",
+    "**/.git/**",
+    "**/venv/**",
+    "**/__pycache__/**",
+    "**/build/**",
+    "**/dist/**",
+]
+
+# File size limit in MB
+max_file_size_mb = 10
+
+# Debounce time in milliseconds
+debounce_ms = 1000
+
+[cache]
+# Maximum number of cached file results
+max_entries = 10000
+
+# Cache TTL in seconds
+ttl_seconds = 3600
+
+[webhooks]
+# Webhook notifications (disabled for now)
+enabled = false
+
+# Webhook endpoints
+critical_url = ""
+high_url = ""
+medium_url = ""
+low_url = ""
+
+# Batch notifications
+batch_size = 50
+
+# Cooldown between notifications (seconds)
+cooldown_seconds = 60
+
+[server]
+# Local web server for status and API
+enabled = true
+host = "127.0.0.1"
+port = 41185  # JesterNet port (next to Joplin's 41184)
+
+[logging]
+# Log level: trace, debug, info, warn, error
+level = "info"
+
+# Output format: json, pretty
+format = "pretty"
+
+# Log file path (optional)
+file = ""
+
+[performance]
+# Number of worker threads
+worker_threads = 4
+
+# Maximum concurrent file scans
+max_concurrent_scans = 100
+
+# Memory limit in MB (0 = unlimited)
+memory_limit_mb = 0
