@@ -1,0 +1,20 @@
+{
+  "manifest_version": 1,
+  "id": "jesternet.swarm-commander",
+  "app_min_version": "2.8",
+  "version": "1.0.0",
+  "name": "JesterNet Swarm Commander",
+  "description": "Multi-agent AI orchestration system - coordinate multiple AI models for complex tasks",
+  "author": "QUANTUM ENCODING LTD",
+  "homepage_url": "https://quantumencoding.io",
+  "repository_url": "https://github.com/quantum-encoding/jesternet-plugin-empire",
+  "keywords": ["jesternet", "ai", "agents", "orchestration", "swarm", "multi-model"],
+  "categories": ["productivity", "ai tools"],
+  "screenshots": [],
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png", 
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  }
+}
