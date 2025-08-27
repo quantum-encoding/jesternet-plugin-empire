@@ -1,0 +1,20 @@
+{
+  "manifest_version": 1,
+  "id": "jesternet.reality-bridge",
+  "app_min_version": "2.8",
+  "version": "1.0.0",
+  "name": "JesterNet Reality Bridge",
+  "description": "Bridge your notes to the physical world - IoT sensors, smart devices, APIs, and live data streams",
+  "author": "QUANTUM ENCODING LTD",
+  "homepage_url": "https://quantumencoding.io",
+  "repository_url": "https://github.com/quantum-encoding/jesternet-plugin-empire",
+  "keywords": ["jesternet", "iot", "sensors", "apis", "realtime", "data", "bridge"],
+  "categories": ["productivity", "iot", "data"],
+  "screenshots": [],
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png", 
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  }
+}
