@@ -1,0 +1,71 @@
+# Dependencies
+node_modules/
+*/node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+*/dist/
+build/
+*/build/
+target/
+*/target/
+*.jpl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment
+.env
+.env.local
+*.log
+
+# Binaries
+*.AppImage
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test coverage
+coverage/
+*.lcov
+
+# TypeScript
+*.tsbuildinfo
+
+# Temporary files
+tmp/
+temp/
+work-photos/
+screenshots/
+
+# OS files
+Thumbs.db
+
+# Rust
+Cargo.lock
+*/Cargo.lock
+debug/
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.Python
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# Nested git repos (manage separately)
+jesternet-chronicler/
+jesternet-command-palette/
